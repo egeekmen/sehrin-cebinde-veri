@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T15:23:20.184099+00:00",
+  "updated_at": "2026-11-30T18:53:18.169662+00:00",
   "events": [
     {
       "title": "2026 TFF PLAJ FUTBOLU LİGİ SÜPER FİNALLERİ",
@@ -11,13 +11,6 @@
     {
       "title": "29 EKİM CUMHURİYET BAYRAMI FENER ALAYI VE SEMİCENK KONSERİ",
       "start": "2026-10-30",
-      "city": "Antalya",
-      "venue": null,
-      "source": "https://www.antalya.bel.tr/tr/etkinlikler"
-    },
-    {
-      "title": "63. ULUSLARARASI ANTALYA ALTIN PORTAKAL FİLM FESTİVALİ",
-      "start": "2026-10-24",
       "city": "Antalya",
       "venue": null,
       "source": "https://www.antalya.bel.tr/tr/etkinlikler"
@@ -39,6 +32,13 @@
     {
       "title": "ANTALYA KENT KÜLTÜRÜ BÜLTENİ",
       "start": "2026-11-01",
+      "city": "Antalya",
+      "venue": null,
+      "source": "https://www.antalya.bel.tr/tr/etkinlikler"
+    },
+    {
+      "title": "ANTALYA KENT KÜLTÜRÜ BÜLTENİ",
+      "start": "2026-12-01",
       "city": "Antalya",
       "venue": null,
       "source": "https://www.antalya.bel.tr/tr/etkinlikler"
